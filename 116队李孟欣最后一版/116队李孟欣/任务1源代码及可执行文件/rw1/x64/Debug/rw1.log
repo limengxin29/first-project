@@ -1,0 +1,37 @@
+﻿  FileName.cpp
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(38,26): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(518,86): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(518,65): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(518,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(518,27): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(540,30): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(540,26): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(540,22): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(540,18): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(547,30): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(547,26): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(547,22): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(547,18): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(557,43): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(557,27): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(565,16): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(571,43): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(583,17): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(584,17): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(614,21): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(614,18): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(633,21): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(633,18): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(724,33): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(724,21): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(731,48): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(731,36): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(731,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(731,17): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(738,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(738,41): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(738,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(738,21): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(743,23): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\FileName.cpp(744,23): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  rw1.vcxproj -> C:\Users\欣欣\Desktop\116队李孟欣\任务1源代码及可执行文件\x64\Debug\rw1.exe
